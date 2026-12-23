@@ -1,5 +1,7 @@
 # go-apikeys
 
+**ARCHIVED 2026-12-23: not used by anything that runs. Do not deploy.**
+
 A production-ready, framework-agnostic API key authentication and management middleware for Go web applications.
 
 [![Go Version](https://img.shields.io/badge/Go-1.24+-00ADD8?style=flat&logo=go)](https://golang.org/)
